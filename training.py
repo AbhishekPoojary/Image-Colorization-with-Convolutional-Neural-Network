@@ -1,5 +1,5 @@
 from torch.utils.data import DataLoader
-from CNN.Dataset import ImageDataset
+from Dataset import ImageDataset
 import torch.optim as optim
 import torch.nn as nn
 from torch import save, load
